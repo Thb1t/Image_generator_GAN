@@ -21,13 +21,6 @@ For me, I used a dataset of cat pictures to train it ! 😺
 
 ---
 
-## ⚙️ Features
-- 🎨 **Train a GAN** on your own dataset of images.
-- 💾 **Save and reload** both generator and discriminator models.
-- 🎲 **Generate batches of fake images** directly from random noise.
-- 📊 **Visualization of generated samples** during training.
-
-
 ## 🖼️ **Example of generated output** :
 <p align="center">
   <img src="Img/generated_image_5.png" width="100" />
@@ -43,25 +36,21 @@ Some generated images show **recognizable cat features** ✅, but results still 
 
 ---
 
-## ⚙️ **How It Works**
+## 🗺️ How it works
 
-- **🎨 Generator (GNet)**
-   Transforms a **random noise vector** (latent space: 📏 `100`) → **synthetic images** (🖼️ `3x64x64`).
-
-- **🔍 Discriminator (DNet)**
-   Receives **real** or **generated images** → outputs a **probability** of being **"real"** (✅ or ❌).
-
-- **🔄 Training Loop**
-   - **Discriminator**: Learns to **distinguish** real 📸 vs. fake 🤖 images.
-   - **Generator**: Learns to **fool** 🎭 the discriminator.
-   - **Optimizer**: **Adam** (📈 `lr=0.0002`).
-
-- **💾 Save & Reuse**
-   Models are saved as **`.pth` files** for later **inference** or fine-tuning.
-
-## 🗺️ Schema
 Here is the GAN architecture :
 ![GAN Schema](Img/Schema.png)
+
+- **Generator (GNet)**
+   Transforms a **random noise vector** (latent space: `100`) → **synthetic images** (`3x64x64`).
+- **Discriminator (DNet)**
+   Receives **real** or **generated images** → outputs a **probability** of being **"real"**.
+- **Training Loop**
+   - **Discriminator**: Learns to **distinguish** real vs. fake images.
+   - **Generator**: Learns to **fool** the discriminator.
+   - **Optimizer**: **Adam** (`lr=0.0002`).
+- **Save & Reuse**
+   Models are saved as **`.pth` files** for later **inference** or fine-tuning.
 
 ---
 
